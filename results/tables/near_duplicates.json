@@ -1,0 +1,8 @@
+{
+ "pairs": 148,
+ "groups_with_duplicates": 131,
+ "images_in_duplicate_groups": 270,
+ "largest_group": 4,
+ "groups_with_conflicting_labels": 37,
+ "threshold": 0.99
+}

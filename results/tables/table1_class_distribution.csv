@@ -1,0 +1,7 @@
+,train,val,test,idrid_external
+grade 0,1259,193,353,168
+grade 1,253,41,76,25
+grade 2,709,77,213,168
+grade 3,136,17,40,93
+grade 4,205,38,52,62
+severe share (3-4),13.3%,15.0%,12.5%,30.0%
