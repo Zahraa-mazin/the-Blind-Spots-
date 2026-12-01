@@ -1,0 +1,11 @@
+# Level 1 and 2 (tables only)
+numpy
+pandas
+# Level 3 (full rerun)
+torch
+timm
+scikit-learn
+opencv-python-headless
+matplotlib
+tabulate
+kaggle        # only to download APTOS from inside the notebook

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper."
+title: "Probing the Blind Spots of Adapted Foundation Models in Diabetic Retinopathy Grading"
+type: software
+authors:
+  - name: "The authors (to be completed on publication)"
+date-released: "2026-11-11"
+license: MIT
+keywords:
+  - diabetic retinopathy
+  - foundation models
+  - class imbalance
+  - external validation
+  - logit adjustment
